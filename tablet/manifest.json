@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-10T22:41:54.731Z",
+  "generated": "2026-12-11T15:04:48.519Z",
   "viewport": {
     "cssWidth": 614,
     "cssHeight": 616,
@@ -45,7 +45,7 @@
         },
         {
           "x": 60,
-          "y": 252,
+          "y": 249,
           "width": 212,
           "height": 107,
           "href": "/",
@@ -54,7 +54,7 @@
         },
         {
           "x": 272,
-          "y": 252,
+          "y": 249,
           "width": 207,
           "height": 107,
           "href": "/about",
@@ -63,7 +63,7 @@
         },
         {
           "x": 479,
-          "y": 252,
+          "y": 249,
           "width": 230,
           "height": 107,
           "href": "https://github.com/Sensus-MMC",
@@ -72,7 +72,7 @@
         },
         {
           "x": 709,
-          "y": 252,
+          "y": 249,
           "width": 243,
           "height": 107,
           "href": "https://discord.gg/UKd3UjGKwQ",
@@ -81,7 +81,7 @@
         },
         {
           "x": 291,
-          "y": 533,
+          "y": 530,
           "width": 653,
           "height": 60,
           "href": "/articles/welcome-to-sensus-mmc",
@@ -90,7 +90,7 @@
         },
         {
           "x": 1375,
-          "y": 1019,
+          "y": 1016,
           "width": 187,
           "height": 51,
           "href": "/about",
@@ -130,7 +130,7 @@
         },
         {
           "x": 60,
-          "y": 252,
+          "y": 249,
           "width": 212,
           "height": 107,
           "href": "/",
@@ -139,7 +139,7 @@
         },
         {
           "x": 272,
-          "y": 252,
+          "y": 249,
           "width": 207,
           "height": 107,
           "href": "/about",
@@ -148,7 +148,7 @@
         },
         {
           "x": 479,
-          "y": 252,
+          "y": 249,
           "width": 230,
           "height": 107,
           "href": "https://github.com/Sensus-MMC",
@@ -157,7 +157,7 @@
         },
         {
           "x": 129,
-          "y": 1354,
+          "y": 1351,
           "width": 100,
           "height": 69,
           "href": "/",
@@ -171,9 +171,9 @@
       "url": "/about",
       "title": "About - Sensus MMC",
       "sourceWidth": 1842,
-      "sourceHeight": 1848,
+      "sourceHeight": 1881,
       "cssWidth": 614,
-      "cssHeight": 616,
+      "cssHeight": 627,
       "tiles": [
         {
           "file": "about/0000.png",
@@ -182,7 +182,7 @@
           "width": 2048,
           "height": 2048,
           "contentWidth": 1842,
-          "contentHeight": 1848
+          "contentHeight": 1881
         }
       ],
       "links": [
@@ -197,7 +197,7 @@
         },
         {
           "x": 60,
-          "y": 252,
+          "y": 249,
           "width": 212,
           "height": 107,
           "href": "/",
@@ -206,7 +206,7 @@
         },
         {
           "x": 272,
-          "y": 252,
+          "y": 249,
           "width": 207,
           "height": 107,
           "href": "/about",
@@ -215,7 +215,7 @@
         },
         {
           "x": 479,
-          "y": 252,
+          "y": 249,
           "width": 230,
           "height": 107,
           "href": "https://github.com/Sensus-MMC",
